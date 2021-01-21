@@ -11,6 +11,8 @@ Overall, the proposed method led to improvements on the odometry accuracy over t
 ## Table of Contents
 
 - [[Kinematics|Kinematics]]
+- [[Method: Theory Formulation|]]
+- [[How to use the Repository|]]
 
 ## Contributors
 
