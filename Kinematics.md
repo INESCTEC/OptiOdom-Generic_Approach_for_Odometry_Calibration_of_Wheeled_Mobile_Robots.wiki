@@ -1,5 +1,15 @@
 # Kinematics
 
+([[back|Home]])
+
+This page defines the kinematics for the steering geometries implemented in the repository and in the article. These geometries are the following ones:
+
+- [Differential Drive](#differential-drive) ( [forward](#forward-kinematics) / [inverse](#inverse-kinematics) )
+- [Ackerman/Tricycle](#ackermantricycle) ( [forward](#forward-kinematics-1) / [inverse](#inverse-kinematics-1) )
+- [Omnidirectional](#omnidirectional) ( [forward](#forward-kinematics-2) / [inverse](#inverse-kinematics-2) )
+
+**Note:** the positive direction of the motors and data from the encoders is defined by the direction of vi (linear velocity of the wheel i)! This consideration is crucial for the method to work properly.
+
 ## Differential Drive
 
 ![kin-diff(compressed)](https://user-images.githubusercontent.com/36474064/105371679-bf0b3100-5bfc-11eb-8e5d-4157edc4eb4b.png)
@@ -185,3 +195,5 @@ _Three-wheeled omnidirectional robot:_
 **Angular velocity of the wheels**
 
 ![kin-diff-wh-w](https://user-images.githubusercontent.com/36474064/105366539-5ec5c080-5bf7-11eb-9370-b85c4903e443.png)
+
+([[back|Home]])
