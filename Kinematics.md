@@ -2,6 +2,8 @@
 
 ## Differential Drive
 
+![kin-diff(compressed)](https://user-images.githubusercontent.com/36474064/105371679-bf0b3100-5bfc-11eb-8e5d-4157edc4eb4b.png)
+
 ### Forward kinematics
 
 ![kin-diff-wh-w-displac](https://user-images.githubusercontent.com/36474064/105365953-b6176100-5bf6-11eb-8272-53a9e7d740ac.png)
@@ -20,6 +22,8 @@
 
 ## Ackerman/Tricycle
 
+![kin-tricyc(compressed)](https://user-images.githubusercontent.com/36474064/105372071-275a1280-5bfd-11eb-9cc9-11d50bc19d9d.png)
+
 ### Forward kinematics
 
 ![kin-ackertricyc-rob-v-displac](https://user-images.githubusercontent.com/36474064/105367189-1a86f000-5bf8-11eb-847d-30cc0a40eec9.png)
@@ -33,6 +37,12 @@
 ![kin-ackertricyc-rob-wh-v](https://user-images.githubusercontent.com/36474064/105367192-1b1f8680-5bf8-11eb-85a1-b7b80315cb73.png)
 
 ## Omnidirectional
+
+![kin-omni-wh(compressed)](https://user-images.githubusercontent.com/36474064/105372513-92a3e480-5bfd-11eb-8192-8c5a5761effb.png)
+
+![kin-omni(3)(compressed)](https://user-images.githubusercontent.com/36474064/105376499-ba954700-5c01-11eb-9cd6-546b0080a778.png)
+
+![kin-omni(4)(compressed)](https://user-images.githubusercontent.com/36474064/105376502-bb2ddd80-5c01-11eb-8c37-964da4dc9ee6.png)
 
 ### Forward kinematics
 
