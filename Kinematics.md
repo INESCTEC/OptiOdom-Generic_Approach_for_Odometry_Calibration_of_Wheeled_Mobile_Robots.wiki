@@ -8,6 +8,9 @@
 - {Xw,Yw}: world's coordinate frame
 - Di: diameter of the wheels
 - b: distance between the right and left wheels
+- n: reduction ratio (\[n:1\]) of the transmission coupled with each motor of the wheels
+- Ce: resolution (ppr) of the encoder coupled with each motor of the wheels
+- #ii: number of thicks counted from the encoder of the wheel i
 - Δdi: linear displacement of the wheel i
 - Δd: linear displacement of the robot
 - Δθ: angular displacement of the robot
@@ -52,6 +55,9 @@
 - D: diameter of the driven/front wheel
 - l: distance between the front and the rear wheels
 - αoff: steering angle offset
+- n: reduction ratio (\[n:1\]) of the transmission coupled with each motor of the wheels
+- Ce: resolution (ppr) of the encoder coupled with each motor of the wheels
+- #ii: number of thicks counted from the encoder of the wheel i
 - Δdf: linear displacement of the driven/front wheel
 - Δd: linear displacement of the robot
 - Δθ: angular displacement of the robot
@@ -106,6 +112,9 @@
 - {Xw,Yw}: world's coordinate frame
 - Di: diameter of the wheels
 - l: distance from the robot's logic center to the wheels' contact point with the ground
+- n: reduction ratio (\[n:1\]) of the transmission coupled with each motor of the wheels
+- Ce: resolution (ppr) of the encoder coupled with each motor of the wheels
+- #ii: number of thicks counted from the encoder of the wheel i
 - Δdi: linear displacement of the wheel i
 - Δd: linear displacement of the robot
 - Δθ: angular displacement of the robot
@@ -123,6 +132,25 @@
 - (li,αi): polar coordinates of the  wheel i relative to the robot coordinate frame
 - βi: angle of the wheel i plane relative to the robot chassis
 - γi: angle between the roller axis and the wheel i plane
+
+
+
+_Three-wheeled omnidirectional robot:_
+
+| i | l (m) | α (rad) | β (rad) | γ (rad) |
+|---|-------|---------|---------|---------|
+| 1 | l     | -pi/3   | 0       | 0       |
+| 2 | l     | pi/3    | 0       | 0       |
+| 3 | l     | pi      | 0       | 0       |
+
+- Four-wheeled omnidirectional robot:
+
+| i | l (m)                       | α (rad) | β (rad)   | γ (rad) |
+|---|-----------------------------|---------|-----------|---------|
+| 1 | sqrt( (l1/2)^2 + (l2/2)^2 ) | α       | pi/2 - α  | -pi/4   |
+| 2 | sqrt( (l1/2)^2 + (l2/2)^2 ) | -α      | -pi/2 + α | pi/4    |
+| 3 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi - α  | -pi/2 + α | pi/4    |
+| 4 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi + α  | pi/2 - α  | -pi/4   |
 
 ### Forward kinematics
 
