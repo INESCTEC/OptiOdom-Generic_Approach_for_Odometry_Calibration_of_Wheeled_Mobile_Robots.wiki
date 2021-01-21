@@ -10,7 +10,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 
 **Note:** the positive direction of the motors and data from the encoders is defined by the direction of vi (linear velocity of the wheel i)! This consideration is crucial for the method to work properly.
 
-## Differential Drive
+## Differential Drive ([up](#kinematics))
 
 ![kin-diff(compressed)](https://user-images.githubusercontent.com/36474064/105371679-bf0b3100-5bfc-11eb-8e5d-4157edc4eb4b.png)
 
@@ -30,7 +30,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 - vi: linear velocity of the wheel i
 - dot{φi}: angular velocity of the wheel i
 
-### Forward kinematics
+### Forward kinematics ([up](#kinematics))
 
 **Linear displacement of the wheels**
 
@@ -46,7 +46,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 
 ![kin-diff-rob-odo](https://user-images.githubusercontent.com/36474064/105366541-5f5e5700-5bf7-11eb-8025-2e891a8b9f29.png)
 
-### Inverse kinematics
+### Inverse kinematics ([up](#kinematics))
 
 **Linear velocity of the wheels**
 
@@ -56,7 +56,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 
 ![kin-diff-wh-w](https://user-images.githubusercontent.com/36474064/105366539-5ec5c080-5bf7-11eb-9370-b85c4903e443.png)
 
-## Ackerman/Tricycle
+## Ackerman/Tricycle ([up](#kinematics))
 
 ![kin-tricyc(compressed)](https://user-images.githubusercontent.com/36474064/105372071-275a1280-5bfd-11eb-9cc9-11d50bc19d9d.png)
 
@@ -78,7 +78,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 - vf: linear velocity of the driven/front wheel
 - dot{φf}: angular velocity of the driven/front wheel
 
-### Forward kinematics
+### Forward kinematics ([up](#kinematics))
 
 **Linear displacement of the wheels**
 
@@ -94,7 +94,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 
 ![kin-diff-rob-odo](https://user-images.githubusercontent.com/36474064/105366541-5f5e5700-5bf7-11eb-8025-2e891a8b9f29.png)
 
-### Inverse kinematics
+### Inverse kinematics ([up](#kinematics))
 
 **Steering angle**
 
@@ -108,7 +108,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 
 ![kin-diff-wh-w](https://user-images.githubusercontent.com/36474064/105366539-5ec5c080-5bf7-11eb-9370-b85c4903e443.png)
 
-## Omnidirectional
+## Omnidirectional ([up](#kinematics))
 
 **Three-wheeled omnidirectional robot**
 
@@ -162,7 +162,7 @@ _Three-wheeled omnidirectional robot:_
 | 3 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi - α  | -pi/2 + α | pi/4    |
 | 4 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi + α  | pi/2 - α  | -pi/4   |
 
-### Forward kinematics
+### Forward kinematics ([up](#kinematics))
 
 ![kin-omni-j-inv](https://user-images.githubusercontent.com/36474064/105368700-b533fe80-5bf9-11eb-8169-3a9f2f67057b.png)
 
@@ -186,7 +186,7 @@ _Three-wheeled omnidirectional robot:_
 
 ![kin-omni-rob-odo](https://user-images.githubusercontent.com/36474064/105368701-b5cc9500-5bf9-11eb-9438-bad9c8f4296d.png)
 
-### Inverse kinematics
+### Inverse kinematics ([up](#kinematics))
 
 **Linear velocity of the wheels**
 
