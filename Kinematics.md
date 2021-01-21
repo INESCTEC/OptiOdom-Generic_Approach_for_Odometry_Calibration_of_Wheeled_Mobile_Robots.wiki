@@ -4,13 +4,30 @@
 
 ![kin-diff(compressed)](https://user-images.githubusercontent.com/36474064/105371679-bf0b3100-5bfc-11eb-8e5d-4157edc4eb4b.png)
 
+- {Xr,Yr}: local coordinate frame of the robot
+- {Xw,Yw}: world's coordinate frame
+- Di: diameter of the wheels
+- b: distance between the right and left wheels
+- Δdi: linear displacement of the wheel i
+- Δd: linear displacement of the robot
+- Δθ: angular displacement of the robot
+- {xk,yk,θk}: odometry estimations for the robot's pose (position and orientation) at the time instant k
+- vi: linear velocity of the wheel i
+- dot{φi}: angular velocity of the wheel i
+
 ### Forward kinematics
 
+**Linear displacement of the wheels**
+
 ![kin-diff-wh-w-displac](https://user-images.githubusercontent.com/36474064/105365953-b6176100-5bf6-11eb-8272-53a9e7d740ac.png)
+
+**Linear and angular displacements of the robot**
 
 ![kin-diff-rob-v-displac](https://user-images.githubusercontent.com/36474064/105366183-ef4fd100-5bf6-11eb-8660-c47177439a73.png)
 
 ![kin-diff-rob-w-displac](https://user-images.githubusercontent.com/36474064/105366177-eeb73a80-5bf6-11eb-90e4-a497035b7822.png)
+
+**Odometry estimation for the robot's pose**
 
 ![kin-diff-rob-odo](https://user-images.githubusercontent.com/36474064/105366541-5f5e5700-5bf7-11eb-8025-2e891a8b9f29.png)
 
