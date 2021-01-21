@@ -58,6 +58,7 @@
 - {xk,yk,θk}: odometry estimations for the robot's pose (position and orientation) at the time instant k
 - v: linear velocity of the robot
 - ω: angular velocity of the robot
+- α: steering angle (without considering αoff)
 - vf: linear velocity of the driven/front wheel
 - dot{φf}: angular velocity of the driven/front wheel
 
@@ -93,11 +94,35 @@
 
 ## Omnidirectional
 
-![kin-omni-wh(compressed)](https://user-images.githubusercontent.com/36474064/105372513-92a3e480-5bfd-11eb-8192-8c5a5761effb.png)
+**Three-wheeled omnidirectional robot**
 
 ![kin-omni(3)(compressed)](https://user-images.githubusercontent.com/36474064/105376499-ba954700-5c01-11eb-9cd6-546b0080a778.png)
 
+**Four-wheeled omnidirectional robot**
+
 ![kin-omni(4)(compressed)](https://user-images.githubusercontent.com/36474064/105376502-bb2ddd80-5c01-11eb-8c37-964da4dc9ee6.png)
+
+- {Xr,Yr}: local coordinate frame of the robot
+- {Xw,Yw}: world's coordinate frame
+- Di: diameter of the wheels
+- l: distance from the robot's logic center to the wheels' contact point with the ground
+- Δdi: linear displacement of the wheel i
+- Δd: linear displacement of the robot
+- Δθ: angular displacement of the robot
+- {xk,yk,θk}: odometry estimations for the robot's pose (position and orientation) at the time instant k
+- v: linear velocity of the robot
+- vn: linear normal velocity of the robot
+- ω: angular velocity of the robot
+- vi: linear velocity of the wheel i
+- dot{φi}: angular velocity of the wheel i
+
+**Parameters of an omnidirectional wheel**
+
+![kin-omni-wh(compressed)](https://user-images.githubusercontent.com/36474064/105372513-92a3e480-5bfd-11eb-8192-8c5a5761effb.png)
+
+- (li,αi): polar coordinates of the  wheel i relative to the robot coordinate frame
+- βi: angle of the wheel i plane relative to the robot chassis
+- γi: angle between the roller axis and the wheel i plane
 
 ### Forward kinematics
 
@@ -107,14 +132,28 @@
 
 ![kin-omni-j-inv(4)](https://user-images.githubusercontent.com/36474064/105368698-b533fe80-5bf9-11eb-9296-4943290e9dd8.png)
 
+**Linear displacement of the wheels**
+
+![kin-diff-wh-w-displac](https://user-images.githubusercontent.com/36474064/105365953-b6176100-5bf6-11eb-8272-53a9e7d740ac.png)
+
+**Linear and angular displacements of the robot**
+
 ![kin-omni-rob-vvnw-displac](https://user-images.githubusercontent.com/36474064/105368704-b6652b80-5bf9-11eb-856b-a611b00a6d85.png)
 
 ![kin-omni-j(3)](https://user-images.githubusercontent.com/36474064/105368691-b402d180-5bf9-11eb-8971-02967b81b68a.png)
 
 ![kin-omni-j(4)](https://user-images.githubusercontent.com/36474064/105368694-b49b6800-5bf9-11eb-9c7f-cd3f679f12ee.png)
 
+**Odometry estimation for the robot's pose**
+
 ![kin-omni-rob-odo](https://user-images.githubusercontent.com/36474064/105368701-b5cc9500-5bf9-11eb-9438-bad9c8f4296d.png)
 
 ### Inverse kinematics
 
+**Linear velocity of the wheels**
+
 ![kin-omni-rob-v](https://user-images.githubusercontent.com/36474064/105368703-b5cc9500-5bf9-11eb-96ca-f293cd3710e7.png)
+
+**Angular velocity of the wheels**
+
+![kin-diff-wh-w](https://user-images.githubusercontent.com/36474064/105366539-5ec5c080-5bf7-11eb-9370-b85c4903e443.png)
