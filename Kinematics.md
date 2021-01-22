@@ -5,8 +5,8 @@
 This page defines the kinematics for the steering geometries implemented in the repository and in the article. These geometries are the following ones:
 
 - [Differential Drive](#differential-drive-up) ( [forward](#forward-kinematics-up) / [inverse](#inverse-kinematics-up) )
-- [Ackerman/Tricycle](#ackermantricycle-up) ( [forward](#forward-kinematics-1-up) / [inverse](#inverse-kinematics-1-up) )
-- [Omnidirectional](#omnidirectional-up) ( [forward](#forward-kinematics-2-up) / [inverse](#inverse-kinematics-2-up) )
+- [Ackerman/Tricycle](#ackermantricycle-up) ( [forward](#forward-kinematics-up-1) / [inverse](#inverse-kinematics-up-1) )
+- [Omnidirectional](#omnidirectional-up) ( [forward](#forward-kinematics-up-2) / [inverse](#inverse-kinematics-up-2) )
 
 **Note:** the positive direction of the motors and data from the encoders is defined by the direction of vi (linear velocity of the wheel i)! This consideration is crucial for the method to work properly.
 
