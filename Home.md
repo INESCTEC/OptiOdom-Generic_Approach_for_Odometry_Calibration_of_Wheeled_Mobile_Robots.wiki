@@ -1,15 +1,16 @@
 # A Novel Approach for Odometry Calibration on Wheeled Robots
 
-Odometry calibration is a field widely studied in the literature for different steering geometries, such as the differential drive, tricycle, and omnidirectional ones. The calibration methods either estimate the kinematic parameters (e.g., the diameter of the wheels) or adjust directly the robot's model to improve the odometry accuracy of the wheeled odometry. To the best of our knowledge, it is not available any method intended for two or more distinct steering geometries. 
+Odometry calibration adjusts the kinematic parameters or directly the robot's model to improve the wheeled odometry accuracy. The existent literature considers in the calibration procedure only one steering geometry (differential drive, Ackerman/tricycle, or omnidirectional). 
 
-So, our method intends to generalize the odometry calibration problem independently of the steering geometry considered. First, both forward and inverse kinematics are defined for the differential drive, Ackerman/tricycle, and omnidirectional geometries that are used in the experiments. Next, it is developed an optimization-based approach that uses the improved Resilient Propagation without weight-backtracking (iRprop-) due to its accuracy and robustness while being only a first-order optimization algorithm for estimating the kinematic parameters using only the position data of the robot. Even though the proposed algorithm is not path-specific, it is also suggested a test path for retrieving odometry data for the calibration procedure. 
+Our method, the OptiOdom calibration algorithm, generalizes the odometry calibration problem independently of the steering geometry considered. It is developed an optimization-based approach that uses the improved Resilient Propagation without weight-backtracking (iRprop-) for estimating the kinematic parameters using only the position data of the robot. Even though a test path is suggested to be used in the calibration procedure, the OptiOdom method is not path-specific. 
 
-The results obtained were evaluated in terms of maximum position and absolute orientation errors over the path and at the final point using four robots on the suggested test path, the square, and on an arbitrary path. The OptiTrack motion capture system was used as a ground-truth. Also, the proposed method is compared with several works proposed in the literature for the four robots used in the experiments. 
+In the experiments performed, the OptiOdom was tested using four different robots on a square, arbitrary, and suggested test paths. The OptiTrack motion capture system was used as a ground-truth. 
 
-Overall, the proposed method led to improvements on the odometry accuracy over the existent literature while being a generalized approach to the odometry calibration problem. The method implemented in MATLAB is available in GitHub as an open-source repository.
+Overall, the use of OptiOdom led to improvements in the odometry accuracy (in terms of maximum distance and absolute orientation errors over the path) over the existent literature while being a generalized approach to the odometry calibration problem. The OptiOdom and the methods from the literature implemented in the article are available in GitHub as an open-source repository.
 
 ## Table of Contents
 
+- [[Literature|Literature]]
 - [[Kinematics|Kinematics]]
 - [[A Novel Approach for Odometry Calibration on Wheeled Robots: Theory Formulation|Method]]
 - [[Experimental Setup|Experimental setup]]
@@ -20,15 +21,19 @@ Overall, the proposed method led to improvements on the odometry accuracy over t
 - **Ricardo B. Sousa** _(corresponding author)_
   - Affiliations: [UTAD](https://www.utad.pt/en/), [INESC TEC](https://www.inesctec.pt/en)
   - Email: ricardo.b.sousa@inesctec.pt
+  - ORCID: [0000-0003-4537-5095](https://orcid.org/0000-0003-4537-5095)
 - **Marcelo R. Petry**
   - Affiliations: [INESC TEC](https://www.inesctec.pt/en)
   - Email: marcelo.petry@inesctec.pt
+  - ORCID: [0000-0002-7023-8562](https://orcid.org/0000-0002-7023-8562)
 - **Professor António Paulo Moreira**
   - Affiliations: [FEUP](https://sigarra.up.pt/feup/en/WEB_PAGE.INICIAL), [INESC TEC](https://www.inesctec.pt/en)
   - Email: amoreira@fe.up.pt
+  - ORCID: [0000-0001-8573-3147](https://orcid.org/0000-0001-8573-3147)
 - **Professor Paulo Costa**
   - Affiliations: [FEUP](https://sigarra.up.pt/feup/en/WEB_PAGE.INICIAL), [INESC TEC](https://www.inesctec.pt/en)
   - Email: paco@fe.up.pt
+  - ORCID: [0000-0002-4846-271X](https://orcid.org/0000-0002-4846-271X)
 
 ## Institutions
 
