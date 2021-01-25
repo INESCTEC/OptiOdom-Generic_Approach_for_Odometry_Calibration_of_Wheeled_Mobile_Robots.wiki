@@ -34,8 +34,8 @@ Therefore, we propose that we estimate the kinematic parameters by minimising a 
 
 As for the processing the ground-truth data, the following two examples illustrate 2 possible approaches. The first approach defines a path segment as the sub-path between the initial position and the data acquisition points along the path, while the second approach defines a sub-path between the data acquisition points and the final pose. However, segments of these two approaches can be correlated with each other if the robot performs the same motion over a segment. In other to have only uncorrelated data for the optimization procedure, we implemented the first approach. However, the other one could also be used.
 
-![method_path-segments_1(compressed)](https://user-images.githubusercontent.com/36474064/105518142-d36c2e00-5ccf-11eb-9315-52a5952b2746.png)
-![method_path-segments_2(compressed)](https://user-images.githubusercontent.com/36474064/105518143-d404c480-5ccf-11eb-8f2b-4edf92a88628.png)
+![method_path-segments_1(compressed)](https://user-images.githubusercontent.com/36474064/105651160-ef2d2b00-5ead-11eb-9d08-b21cf50a47e9.png)
+![method_path-segments_2(compressed)](https://user-images.githubusercontent.com/36474064/105651161-ef2d2b00-5ead-11eb-9f00-f8bdb0e2e811.png)
 
 ## Calibration Procedure ([up](#a-novel-approach-for-odometry-calibration-on-wheeled-robots-theory-formulation))
 
