@@ -45,7 +45,7 @@ As for the processing the ground-truth data, the following two examples illustra
    - Set a radius decreasing ration (r%)
    - Update the linear velocities of the robot after each l 180º curve (v{l+1} = r% * v{l} or vn{l+1} = r% * vn{l})
    - Measure the absolute position after the robot has gone through 0.5m linear displacement (based on odometry)
-3. Repeat steps 1-2 for two more times (N/2{diff,tricyc} and N/4{\omni} = 3)
+3. Repeat steps 1-2 if needed (for noise robustness)
 4. Repeat steps 1-3 in CCW direction
 5. Omnidirectional robot: repeat steps 1-4 with linear velocity in direction of vn
 6. Perform the optimization procedure
