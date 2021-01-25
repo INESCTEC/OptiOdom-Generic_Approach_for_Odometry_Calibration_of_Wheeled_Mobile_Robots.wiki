@@ -31,7 +31,7 @@
    - Measure the absolute **pose** after the robot has gone through 0.5m linear displacement (based on odometry)
 3. Repeat steps 1-2 if needed (for noise robustness)
 4. Repeat steps 1-3 in CCW direction
-5. Omnidirectional robot: repeat steps 1-4 with linear velocity in direction of vn
+5. Repeat steps 1-4 with linear velocity in direction of vn
 6. Perform the optimization procedure
 7. Adjust the robot parameters given the result from the previous step
 
