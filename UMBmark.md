@@ -4,9 +4,9 @@
 
 - [Parameters of the Robot](#parameters-of-the-robot-up)
 - [Systematic Errors](#systematic-errors-up)
-  - [Unequal wheel diameters](#unequal-wheel-diameters)
-  - [Wheelbase uncertainty](#wheelbase-uncertainty)
-  - [Scaling error](#scaling-error)
+  - [Unequal wheel diameters](#unequal-wheel-diameters-up)
+  - [Wheelbase uncertainty](#wheelbase-uncertainty-up)
+  - [Scaling error](#scaling-error-up)
 - [Initialization](#initialization-up)
 - [Procedure](#procedure-up)
 - [Calibration](#calibration-up)
@@ -24,15 +24,15 @@
 
 ## Systematic Errors ([up](#umbmark))
 
-### Unequal wheel diameters
+### Unequal wheel diameters ([up](#umbmark))
 
 ![lit-umbmark-ed](https://user-images.githubusercontent.com/36474064/105705251-dbaeae00-5f07-11eb-977f-215052926dcf.png)
 
-### Wheelbase uncertainty
+### Wheelbase uncertainty ([up](#umbmark))
 
 ![lit-umbmark-eb](https://user-images.githubusercontent.com/36474064/105705254-dc474480-5f07-11eb-8a0f-1ef0b14221aa.png)
 
-### Scaling error
+### Scaling error ([up](#umbmark))
 
 **Note:** the UMBmark method assumes that the scaling error was already corrected.
 
