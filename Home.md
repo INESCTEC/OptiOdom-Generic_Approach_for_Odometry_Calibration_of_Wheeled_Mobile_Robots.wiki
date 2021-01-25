@@ -1,4 +1,4 @@
-# The OptiOdom Odometry Calibration Method
+# OptiOdom: An Steering-Agnostic Approach for Odometry Calibration of Wheeled Mobile Robots
 
 Odometry calibration adjusts the kinematic parameters or directly the robot's model to improve the wheeled odometry accuracy. The existent literature considers in the calibration procedure only one steering geometry (differential drive, Ackerman/tricycle, or omnidirectional). 
 
@@ -12,7 +12,7 @@ Overall, the use of OptiOdom led to improvements in the odometry accuracy (in te
 
 - [[Literature|Literature]]
 - [[Kinematics|Kinematics]]
-- [[The OptiOdom Odometry Calibration Method: Theory Formulation|Method]]
+- [[OptiOdom: An Steering-Agnostic Approach for Odometry Calibration of Wheeled Mobile Robots: Theory Formulation|Method]]
 - [[Experimental Setup|Experimental setup]]
 
 ## Contributors
