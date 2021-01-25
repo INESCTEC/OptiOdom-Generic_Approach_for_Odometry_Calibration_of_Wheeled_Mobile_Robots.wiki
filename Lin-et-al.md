@@ -2,12 +2,12 @@
 
 ([[back|Literature]])
 
-## Parameters of the Robot ([up](#kallasi-et-al))
+## Parameters of the Robot ([up](#lin-et-al))
 
-## Initialization ([up](#kallasi-et-al))
+## Initialization ([up](#lin-et-al))
 
-## Procedure ([up](#kallasi-et-al))
+## Procedure ([up](#lin-et-al))
 
-## Calibration ([up](#kallasi-et-al))
+## Calibration ([up](#lin-et-al))
 
 ([[back|Literature]])
