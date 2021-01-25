@@ -1,4 +1,4 @@
-# A Novel Approach for Odometry Calibration on Wheeled Robots
+# The OptiOdom Odometry Calibration Method
 
 Odometry calibration adjusts the kinematic parameters or directly the robot's model to improve the wheeled odometry accuracy. The existent literature considers in the calibration procedure only one steering geometry (differential drive, Ackerman/tricycle, or omnidirectional). 
 
@@ -12,7 +12,7 @@ Overall, the use of OptiOdom led to improvements in the odometry accuracy (in te
 
 - [[Literature|Literature]]
 - [[Kinematics|Kinematics]]
-- [[A Novel Approach for Odometry Calibration on Wheeled Robots: Theory Formulation|Method]]
+- [[The OptiOdom Odometry Calibration Method: Theory Formulation|Method]]
 - [[Experimental Setup|Experimental setup]]
 
 ## Contributors
@@ -39,3 +39,8 @@ Overall, the use of OptiOdom led to improvements in the odometry accuracy (in te
 - [CRIIS - Centre for Robotics in Industry and Intelligent Systems](https://criis.inesctec.pt/) from [INESC TEC - Institute for Systems and Computer Engineering, Technology and Science](https://www.inesctec.pt/en)
 - [Faculty of Engineering, University of Porto (FEUP)](https://sigarra.up.pt/feup/en/WEB_PAGE.INICIAL)
 - [Universidade de Trás-os-Montes e Alto Douro (UTAD)](https://www.utad.pt/en/)
+
+## Other Works Related with Wheel Odometry Calibration
+
+- R. B. Sousa, M. R. Petry, and A. P. Moreira, "Evolution of odometry calibration methods for ground mobile robots," in 2020 IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC), April 2020, pp. 294–299. doi: [10.1109/ICARSC49921.2020.9096154](https://doi.org/10.1109/ICARSC49921.2020.9096154).
+- R. B. Sousa, "Odometry and extrinsic sensor calibration on mobile robots," Master's thesis, Faculty of Engineering of the University of Porto (FEUP), INESC TEC – Institute for Systems and Computer Engineering, Technology and Science, Porto, Portugal, 2020. url: [https://sigarra.up.pt/feup/en/pub_geral.pub_view?pi_pub_base_id=410008](https://sigarra.up.pt/feup/en/pub_geral.pub_view?pi_pub_base_id=410008).
