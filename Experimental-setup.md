@@ -59,7 +59,7 @@
 **OptiTrack Motion Capture system:**
 
 - 6 Flex3 InfraRed cameras
-- Area: 3m x 2.5m
+- Usable area: 3m x 2.5m (total area: 6m x 2.5m)
 
 _(area available for the experiments)_
 
