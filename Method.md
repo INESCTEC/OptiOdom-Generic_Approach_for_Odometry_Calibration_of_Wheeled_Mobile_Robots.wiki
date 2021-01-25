@@ -9,11 +9,11 @@ The odometry equations can be defined to a time instant in which it is possible 
 
 _(Differencial drive and Ackerman/tricycle)_
 
-![method-odomv2-diffackertricyc](https://user-images.githubusercontent.com/36474064/105515135-3c51a700-5ccc-11eb-835a-d69388ba6e7b.png)
+![method-odomv2-diffackertricyc](https://user-images.githubusercontent.com/36474064/105651392-a7f36a00-5eae-11eb-8100-e8a01f009814.png)
 
 _(Omnidirectional)_
 
-![method-odomv2-omni](https://user-images.githubusercontent.com/36474064/105515134-3bb91080-5ccc-11eb-8e6e-eb8f7d8f4147.png)
+![method-odomv2-omni](https://user-images.githubusercontent.com/36474064/105651306-682c8280-5eae-11eb-8d93-d78699f55bcc.png)
 
 **Note:** the time instants i and k are time instants where we have available ground-truth data for the robot's pose (_x_, _y_, _θ_).
 
