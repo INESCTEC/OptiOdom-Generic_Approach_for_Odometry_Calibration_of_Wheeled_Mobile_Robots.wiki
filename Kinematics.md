@@ -102,7 +102,7 @@ This page defines the kinematics for the steering geometries implemented in the 
 
 **Linear velocity of the driven/front wheel**
 
-![kin-ackertricyc-rob-wh-v](https://user-images.githubusercontent.com/36474064/105367192-1b1f8680-5bf8-11eb-85a1-b7b80315cb73.png)
+![kin-ackertricyc-rob-wh-v](https://user-images.githubusercontent.com/36474064/105651962-24d31380-5eb0-11eb-81b5-d842f3979e96.png)
 
 **Angular velocity of the wheels**
 
@@ -155,12 +155,12 @@ _Three-wheeled omnidirectional robot:_
 
 - Four-wheeled omnidirectional robot:
 
-| i | l (m)                       | α (rad) | β (rad)   | γ (rad) |
-|---|-----------------------------|---------|-----------|---------|
-| 1 | sqrt( (l1/2)^2 + (l2/2)^2 ) | α       | pi/2 - α  | -pi/4   |
-| 2 | sqrt( (l1/2)^2 + (l2/2)^2 ) | -α      | -pi/2 + α | pi/4    |
-| 3 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi - α  | -pi/2 + α | pi/4    |
-| 4 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi + α  | pi/2 - α  | -pi/4   |
+| i | l (m)                       | α (rad)        | β (rad)   | γ (rad) |
+|---|-----------------------------|----------------|-----------|---------|
+| 1 | sqrt( (l1/2)^2 + (l2/2)^2 ) | α = atan(l2/l1)| pi/2 - α  | -pi/4   |
+| 2 | sqrt( (l1/2)^2 + (l2/2)^2 ) | -α             | -pi/2 + α | pi/4    |
+| 3 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi - α         | -pi/2 + α | pi/4    |
+| 4 | sqrt( (l1/2)^2 + (l2/2)^2 ) | pi + α         | pi/2 - α  | -pi/4   |
 
 ### Forward kinematics ([up](#kinematics))
 
