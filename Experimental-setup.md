@@ -65,6 +65,10 @@ _(area available for the experiments)_
 
 ![exp-area](https://user-images.githubusercontent.com/36474064/105526631-922d4b80-5cda-11eb-908a-ce550caf1bf4.png)
 
+![experiments-space-1](https://user-images.githubusercontent.com/36474064/105739958-994d9700-5f30-11eb-9d6e-38758962e4b9.jpg)
+![experiments-space-2](https://user-images.githubusercontent.com/36474064/105739967-9a7ec400-5f30-11eb-9c90-9f3d3299c2a0.jpg)
+![experiments-space-3](https://user-images.githubusercontent.com/36474064/105739972-9b175a80-5f30-11eb-8b9d-2190ab449cb1.jpg)
+
 **Note:** the carpet put on the floor is needed to reduce the light reflections that could perturbe the OptiTrack measurements, even though we can put masks on the light reflections in Motive (software platform designed to control the OptiTrack motion capture system).
 
 _(Flex3 IR camera)_
