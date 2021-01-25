@@ -32,7 +32,7 @@
 3. Repeat steps 1-2 if needed (for noise robustness)
 4. Repeat steps 1-3 in CCW direction
 5. Repeat steps 1-4 with linear velocity in direction of vn
-6. Perform the optimization procedure
+6. Compute the kinematic parameters using the least-squares algorithm
 7. Adjust the robot parameters given the result from the previous step
 
 ## Calibration ([up](#lin-et-al))
