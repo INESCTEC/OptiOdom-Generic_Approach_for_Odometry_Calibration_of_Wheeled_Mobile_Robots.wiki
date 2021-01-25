@@ -121,7 +121,9 @@ This page defines the kinematics for the steering geometries implemented in the 
 - {Xr,Yr}: local coordinate frame of the robot
 - {Xw,Yw}: world's coordinate frame
 - Di: diameter of the wheels
-- l: distance from the robot's logic center to the wheels' contact point with the ground
+- l: distance from the robot's geometric center to the wheels' contact point with the ground
+- l1: distance between the robot's front and rear wheels
+- l2: distance between the robot's left and right wheels
 - n: reduction ratio (\[n:1\]) of the transmission coupled with each motor of the wheels
 - Ce: resolution (ppr) of the encoder coupled with each motor of the wheels
 - #ii: number of thicks counted from the encoder of the wheel i
