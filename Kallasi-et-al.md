@@ -5,6 +5,9 @@
 - [Parameters of the Robot](#parameters-of-the-robot-up)
 - [Procedure](#procedure-up)
 - [Calibration](#calibration-up)
+  - [Angular displacement](#angular-displacement-up)
+  - [Least-squares algorithm](#least-squares-algorithm-up)
+  - [Kinematic parameters](#kinematic-parameters-up)
 
 ## Parameters of the Robot ([up](#kallasi-et-al))
 
