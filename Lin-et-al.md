@@ -37,4 +37,24 @@
 
 ## Calibration ([up](#lin-et-al))
 
+### Matriz Jomni
+
+![lit-lin-j](https://user-images.githubusercontent.com/36474064/105780330-1ba57d80-5f68-11eb-8b6c-363156b4829c.png)
+
+**Note:** even though it could be set all the matrices' coefficients unknown, the shapes of Jomni3 and Jomni4 are already known due to the definition of forward kinematics for the three and four-wheeled omnidirectional robots.
+
+### Simplified odometry equations
+
+_(example for the three-wheeled omnidirectional robot; the four-wheeled is very similar!)_
+
+![lit-lin-r](https://user-images.githubusercontent.com/36474064/105780794-27de0a80-5f69-11eb-909e-bd78ed673d70.png)
+
+![lit-lin-m](https://user-images.githubusercontent.com/36474064/105780791-27457400-5f69-11eb-8020-ebbbf584d873.png)
+
+![lit-lin-odo](https://user-images.githubusercontent.com/36474064/105780774-1e54a280-5f69-11eb-9979-65dfe761db47.png)
+
+### Least-squares algorithm
+
+
+
 ([[back|Literature]])
