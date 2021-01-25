@@ -1,4 +1,4 @@
-# A Novel Approach for Odometry Calibration on Wheeled Robots: Theory Formulation
+# The OptiOdom Odometry Calibration Method: Theory Formulation
 
 ([[back|Home]])
 
@@ -23,7 +23,7 @@ Therefore, we propose that we estimate the kinematic parameters by minimising a 
 
 ![method-opti2](https://user-images.githubusercontent.com/36474064/105516858-41aff100-5cce-11eb-805b-9f4a7c934be3.png)
 
-## Test Path ([up](#a-novel-approach-for-odometry-calibration-on-wheeled-robots-theory-formulation))
+## Test Path ([up](#the-optiodom-odometry-calibration-method-theory-formulation))
 
 ![method_test-path(compressed)](https://user-images.githubusercontent.com/36474064/105518144-d404c480-5ccf-11eb-94be-787d0f77d744.png)
 
@@ -37,7 +37,7 @@ As for the processing the ground-truth data, the following two examples illustra
 ![method_path-segments_1(compressed)](https://user-images.githubusercontent.com/36474064/105651160-ef2d2b00-5ead-11eb-9d08-b21cf50a47e9.png)
 ![method_path-segments_2(compressed)](https://user-images.githubusercontent.com/36474064/105651161-ef2d2b00-5ead-11eb-9f00-f8bdb0e2e811.png)
 
-## Calibration Procedure ([up](#a-novel-approach-for-odometry-calibration-on-wheeled-robots-theory-formulation))
+## Calibration Procedure ([up](#the-optiodom-odometry-calibration-method-theory-formulation))
 
 1. Measure  the  absolute  position  of  the  robot  and  initialize  the  odometry  system  with  that position (the orientation can be initialized with 0º)
 2. Run the robot through a curvilinear motion in CW direction (ω < 0):
