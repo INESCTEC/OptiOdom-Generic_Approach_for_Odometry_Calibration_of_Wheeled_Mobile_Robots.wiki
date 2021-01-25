@@ -14,7 +14,6 @@ Overall, the use of OptiOdom led to improvements in the odometry accuracy (in te
 - [[Kinematics|Kinematics]]
 - [[A Novel Approach for Odometry Calibration on Wheeled Robots: Theory Formulation|Method]]
 - [[Experimental Setup|Experimental setup]]
-- [[How to use this GitHub Repository|How to use]]
 
 ## Contributors
 
