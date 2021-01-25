@@ -12,7 +12,7 @@ Overall, the use of OptiOdom led to improvements in the odometry accuracy (in te
 
 - [[Literature|Literature]]
 - [[Kinematics|Kinematics]]
-- [[OptiOdom: An Steering-Agnostic Approach for Odometry Calibration of Wheeled Mobile Robots: Theory Formulation|Method]]
+- [[OptiOdom: Theory Formulation|Method]]
 - [[Experimental Setup|Experimental setup]]
 
 ## Contributors
