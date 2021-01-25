@@ -63,7 +63,7 @@
 
 ![lit-umbmark-epsilon](https://user-images.githubusercontent.com/36474064/105706392-63e18300-5f09-11eb-9a39-e5d3518eb8f8.png)
 
-### Center of gravity ([up](#jung-and-chung))
+### Centers of gravity ([up](#jung-and-chung))
 
 ![lit-umbmark-cg](https://user-images.githubusercontent.com/36474064/105706393-647a1980-5f09-11eb-95b1-917684fce4f0.png)
 
