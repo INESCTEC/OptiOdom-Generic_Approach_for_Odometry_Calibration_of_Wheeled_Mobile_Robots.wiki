@@ -29,4 +29,18 @@
 
 ## Calibration ([up](#kallasi-et-al))
 
+### Angular displacement ([up](#kallasi-et-al))
+
+![lit-kallasi-w-displac](https://user-images.githubusercontent.com/36474064/105779034-7689a580-5f65-11eb-900a-19d610101f5c.png)
+
+### Least-squares algorithm ([up](#kallasi-et-al))
+
+![lit-kallasi-ab-mat](https://user-images.githubusercontent.com/36474064/105779515-750cad00-5f66-11eb-8b1e-8c8bd2d25797.png)
+
+![lit-kallasi-phi-mat](https://user-images.githubusercontent.com/36474064/105779628-aa18ff80-5f66-11eb-9d1d-fa447a5b4090.png)
+
+### Kinematic parameters ([up](#kallasi-et-al))
+
+![lit-kallasi-param](https://user-images.githubusercontent.com/36474064/105779826-13990e00-5f67-11eb-9410-e02872ab5454.png)
+
 ([[back|Literature]])
