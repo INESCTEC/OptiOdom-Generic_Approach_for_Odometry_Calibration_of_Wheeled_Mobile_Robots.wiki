@@ -55,6 +55,12 @@ _(example for the three-wheeled omnidirectional robot; the four-wheeled is very 
 
 ### Least-squares algorithm
 
+(three-wheeled omnidirectional robot)
 
+![lit-lin-komni3](https://user-images.githubusercontent.com/36474064/105781476-953e6b00-5f6a-11eb-8df2-6838222028f9.png)
+
+![lit-lin-leastsqomni3](https://user-images.githubusercontent.com/36474064/105781479-966f9800-5f6a-11eb-9790-db4950d7d081.png)
+
+(four-wheeled omnidirectional robot)
 
 ([[back|Literature]])
