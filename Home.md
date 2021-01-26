@@ -40,6 +40,10 @@ Overall, the use of OptiOdom led to improvements in the odometry accuracy (in te
 - [Faculty of Engineering, University of Porto (FEUP)](https://sigarra.up.pt/feup/en/WEB_PAGE.INICIAL)
 - [Universidade de Trás-os-Montes e Alto Douro (UTAD)](https://www.utad.pt/en/)
 
+## Funding
+
+This work is financed by the ERDF - European Regional Development Fund through the Operational Programme for Competitiveness and Internationalisation - COMPETE 2020 Programme, and by National Funds through the Portuguese funding agency, FCT - Fundação para a Ciência e a Tecnologia, within project SAICTPAC/0034/2015- POCI-01-0145-FEDER-016418. This work is also financed by the ERDF - European Regional Development Fund through the Operational Programme for Competitiveness and Internationalisation - COMPETE 2020 Programme within project POCI-01-0145-FEDER-006961, and by National Funds through the FCT - Fundação para a Ciência e a Tecnologia (Portuguese Foundation for Science and Technology) as part of project  UID/EEA/50014/2013.
+
 ## Other Works Related with Wheel Odometry Calibration
 
 - R. B. Sousa, M. R. Petry, and A. P. Moreira, "Evolution of odometry calibration methods for ground mobile robots," in 2020 IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC), April 2020, pp. 294–299. doi: [10.1109/ICARSC49921.2020.9096154](https://doi.org/10.1109/ICARSC49921.2020.9096154).
